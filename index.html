@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!--Let browser know website is optimized for mobile-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--Import Google Icon Font-->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Compiled and minified CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <!-- materialize right-to-left -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/mohamadlounnas/materialize-rtl-support@master/dist/css/materialize.rtl.min.css" />
+
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css"
+    integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+
+<body>
+
+  <nav class="cyan darken-4">
+
+    <div class="container">
+
+      <div class="nav-wrapper">
+
+        <a href="index.html" class="brand-logo left">webprog.ir</a>
+
+        <a href="#" data-target="mobile-demo" class="sidenav-trigger show-on-large right">
+          <i class="material-icons">menu</i>
+        </a>
+
+        <ul class="right hide-on-med-and-down">
+
+          <li class="active">
+            <a href="index.html">داشبورد</a>
+          </li>
+
+          <li>
+            <a href="posts.html"> پست</a>
+          </li>
+
+          <li>
+            <a href="categories.html">دسته بندی</a>
+          </li>
+
+          <li>
+            <a href="comments.html">کامنت</a>
+          </li>
+
+          <li>
+            <a href="users.html">کاربران</a>
+          </li>
+
+        </ul>
+
+        <!-- Side nav -->
+        <ul id="mobile-demo" class="sidenav">
+
+          <li>
+
+            <div class="user-view">
+
+              <div class="background">
+                <img src="./img/abstract2.jpg" alt="">
+              </div>
+
+              <a href="#">
+                <img src="./img/avatar_svg/boy-1.svg" alt="" class="circle">
+              </a>
+
+              <a href="#">
+                <span class="name white-text">علی شیخ</span>
+              </a>
+
+              <a href="#">
+                <span class="email white-text">Ali@gmail.com</span>
+              </a>
+
+            </div>
+
+          </li>
+
+          <li>
+            <a href="index.html">
+              <i class="material-icons">dashboard</i> داشبورد </a>
+          </li>
+
+          <li>
+            <a href="posts.html">پست</a>
+          </li>
+
+          <li>
+            <a href="categories.html">دسته بندی</a>
+          </li>
+
+          <li>
+            <a href="comments.html">کامنت</a>
+          </li>
+
+          <li>
+            <a href="users.html">کاربران</a>
+          </li>
+
+          <li>
+            <div class="divider"></div>
+          </li>
+
+          <li>
+            <a class="subheader">تنظیمات</a>
+          </li>
+
+          <li>
+            <a href="login.html" class="waves-effect">خروج</a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- Section: Status -->
+  <section class="section center">
+
+    <div class="row">
+
+      <div class="col s12 m6 l3">
+
+        <div class="card-panel cyan darken-3 white-text center">
+
+          <i class="material-icons medium">insert_emoticon</i>
+
+          <h5>فروش ماهانه</h5>
+
+          <h3 class="count">345460</h3>
+
+          <div class="progress cyan darken-4">
+            <div class="determinate white" style="width: 40%;"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col s12 m6 l3">
+
+        <div class="card-panel center">
+
+          <i class="material-icons medium">mode_edit</i>
+
+          <h5>پست ها</h5>
+
+          <h3 class="count">308</h3>
+
+          <div class="progress grey lighten-1">
+
+            <div class="determinate cyan darken-3" style="width: 20%;"></div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col s12 m6 l3">
+
+        <div class="card-panel cyan darken-3 white-text center">
+
+          <i class="material-icons medium">mode_comment</i>
+
+          <h5>کامنت ها</h5>
+
+          <h3 class="count">5600</h3>
+
+          <div class="progress cyan darken-4">
+
+            <div class="determinate white" style="width: 40%;"></div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col s12 m6 l3">
+
+        <div class="card-panel center">
+
+          <i class="material-icons medium">supervisor_account</i>
+
+          <h5>کاربران</h5>
+
+          <h3 class="count">270</h3>
+
+          <div class="progress grey lighten-1">
+
+            <div class="determinate cyan darken-3" style="width: 10%;"></div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="section cyan darken-3">
+
+    <div class="row">
+
+      <div class="col s12 m6 l8">
+
+        <ul class="collapsible white">
+
+          <li class="active">
+
+            <div class="collapsible-header">
+              <i class="material-icons">filter_drama</i>
+              لورم ایپسوم
+            </div>
+
+            <div class="collapsible-body">
+              <p>
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و
+                متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و
+                کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد. کتابهای زیادی در شصت و سه درصد گذشته، حال و آینده
+                شناخت فراوان جامعه و متخصصان را می طلبد تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی
+                الخصوص طراحان خلاقی و فرهنگ پیشرو در زبان فارسی ایجاد کرد.
+              </p>
+            </div>
+
+          </li>
+
+          <li>
+
+            <div class="collapsible-header">
+              <i class="material-icons">place</i>
+              لورم ایپسوم
+            </div>
+
+            <div class="collapsible-body">
+              <p>
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و
+                متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و
+                کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد. کتابهای زیادی در شصت و سه درصد گذشته، حال و آینده
+                شناخت فراوان جامعه و متخصصان را می طلبد تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی
+                الخصوص طراحان خلاقی و فرهنگ پیشرو در زبان فارسی ایجاد کرد.
+              </p>
+
+            </div>
+
+          </li>
+
+          <li>
+
+            <div class="collapsible-header">
+              <i class="material-icons">whatshot</i>
+              لورم ایپسوم
+            </div>
+
+            <div class="collapsible-body">
+
+              <p>
+                لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است. چاپگرها و
+                متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و
+                کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد. کتابهای زیادی در شصت و سه درصد گذشته، حال و آینده
+                شناخت فراوان جامعه و متخصصان را می طلبد تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی
+                الخصوص طراحان خلاقی و فرهنگ پیشرو در زبان فارسی ایجاد کرد.
+              </p>
+
+            </div>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="col s12 m6 l4">
+
+        <!-- Latest Comments -->
+        <ul class="collection with-header">
+
+          <li class="collection-header">
+            <h5>کامنت های اخیر</h5>
+          </li>
+
+          <li class="collection-item avatar">
+
+            <img src="./img/avatar_svg/boy.svg" alt="" class="circle">
+
+            <span class="title">علی شیخ</span>
+
+            <p class="truncate">
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+            </p>
+
+            <a href="" class="approve green-text">تایید</a> |
+
+            <a href="" class="deny red-text">حذف</a>
+
+          </li>
+
+          <li class="collection-item avatar">
+
+            <img src="./img/avatar_svg/man.svg" alt="" class="circle">
+
+            <span class="title">الینا حکیمیان</span>
+
+            <p class="truncate">
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک
+              است.
+            </p>
+
+            <a href="" class="approve green-text">تایید</a> |
+
+            <a href="" class="deny red-text">حذف</a>
+
+          </li>
+
+          <li class="collection-item avatar">
+
+            <img src="./img/avatar_svg/man-1.svg" alt="" class="circle">
+
+            <span class="title">سارینا صفائیان</span>
+
+            <p class="truncate">
+              لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.
+            </p>
+
+            <a href="" class="approve green-text">تایید</a> |
+
+            <a href="" class="deny red-text">حذف</a>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section class="section">
+
+    <div class="row">
+
+      <div class="col s12 m6 l8">
+
+        <div class="card">
+
+          <div class="card-content">
+
+            <span class="card-title">پست های اخیر</span>
+
+            <table class="striped">
+
+              <thead>
+
+                <tr>
+                  <th>عنوان</th>
+                  <th>دسته بندی</th>
+                  <th></th>
+                </tr>
+
+              </thead>
+
+              <tbody>
+
+                <tr>
+                  <td>پست اول</td>
+                  <td>لورم ایپسوم</td>
+                  <td>
+                    <a href="#" class="btn cyan darken-3">جزئیات</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>پست دوم</td>
+                  <td>لورم ایپسوم</td>
+                  <td>
+                    <a href="#" class="btn cyan darken-3">جزئیات</a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>پست سوم</td>
+                  <td>لورم ایپسوم</td>
+                  <td>
+                    <a href="#" class="btn cyan darken-3">جزئیات</a>
+                  </td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col s12 m6 l4">
+
+        <div class="card">
+
+          <div class="card-content">
+
+            <span class="card-title">ایجاد تسک</span>
+
+            <form>
+              <div class="input-field">
+                <input type="text" placeholder="افزودن تسک ...">
+              </div>
+            </form>
+
+            <ul class="collection">
+
+              <li class="collection-item">
+
+                <div>
+                  تسک یک
+                  <a href="#" class="secondary-content">
+                    <i class="material-icons">close</i>
+                  </a>
+                </div>
+
+              </li>
+
+              <li class="collection-item">
+
+                <div>
+                  تسک دو
+                  <a href="#" class="secondary-content delete">
+                    <i class="material-icons">close</i>
+                  </a>
+                </div>
+
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer class="section cyan darken-3 white-text center">
+    <h5>WebProg.ir &copy; 2019</h5>
+  </footer>
+
+
+  <!-- Fixed Action Button -->
+  <div class="fixed-action-btn">
+
+    <a class="btn-floating btn-large cyan darken-4">
+      <i class="material-icons">add</i>
+    </a>
+
+    <ul>
+
+      <li>
+
+        <a href="#post-modal" class="modal-trigger btn-floating cyan darken-3">
+          <i class="material-icons">mode_edit</i>
+        </a>
+
+      </li>
+
+      <li>
+
+        <a href="#category-modal" class="modal-trigger btn-floating cyan darken-3">
+          <i class="material-icons">folder</i>
+        </a>
+
+      </li>
+
+      <li>
+
+        <a href="#user-modal" class="modal-trigger btn-floating cyan darken-3">
+          <i class="material-icons">supervisor_account</i>
+        </a>
+
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <!-- Add Post Modal -->
+  <div id="post-modal" class="modal">
+
+    <div class="modal-content">
+
+      <h5>افزودن پست</h5>
+
+      <form>
+
+        <div class="input-field">
+          <input type="text" id="title">
+          <label for="title">عنوان</label>
+        </div>
+
+        <div class="input-field">
+          <select>
+            <option value="" disabled selected>انتخاب دسته</option>
+            <option value="1">دسته اول</option>
+            <option value="2">دسته دوم</option>
+            <option value="3">دسته سوم</option>
+            <option value="4">دسته چهارم</option>
+          </select>
+          <label>دسته</label>
+        </div>
+
+        <div class="input-field">
+          <textarea name="body" id="body" class="materialize-textarea"></textarea>
+          <label for="body">Body</label>
+        </div>
+
+      </form>
+
+
+
+    </div>
+
+    <div class="modal-footer">
+      <a href="#!" class="modal-action modal-close btn cyan darken-3 white-text">ارسال</a>
+    </div>
+
+  </div>
+
+
+  <!-- Add Category Modal -->
+  <div id="category-modal" class="modal">
+
+    <div class="modal-content">
+
+      <h5>افزودن دسته</h5>
+
+      <form>
+
+        <div class="input-field">
+          <input type="text" id="title">
+          <label for="title">عنوان</label>
+        </div>
+
+      </form>
+
+    </div>
+
+
+    <div class="modal-footer">
+      <a href="#!" class="modal-action modal-close btn cyan darken-3 white-text">ارسال</a>
+    </div>
+
+  </div>
+
+
+  <!-- Add User Modal -->
+  <div id="user-modal" class="modal">
+
+    <div class="modal-content">
+
+      <h5>افزودن کاربر</h5>
+
+      <form>
+
+        <div class="input-field">
+          <input type="text" id="name">
+          <label for="name">نام</label>
+        </div>
+
+        <div class="input-field">
+          <input type="email" id="email">
+          <label for="email">ایمیل</label>
+        </div>
+
+        <div class="input-field">
+          <input type="password" id="password">
+          <label for="password">پسورد</label>
+        </div>
+
+        <div class="input-field">
+          <input type="password" id="password2">
+          <label for="password2">تایید پسورد</label>
+        </div>
+
+      </form>
+
+    </div>
+
+    <div class="modal-footer">
+      <a href="#!" class="modal-action modal-close btn cyan darken-3 white-text">ارسال</a>
+    </div>
+
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <!--Import jQuery before materialize.js-->
+  <script type="text/javascript" src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="https://cdn.ckeditor.com/4.12.1/standard/ckeditor.js"></script>
+
+  <script>
+    $(document).ready(function () {
+
+      $('.sidenav').sidenav({
+        edge: 'right'
+      });
+
+      // Counter
+      $('.count').each(function () {
+        $(this).prop('Counter', 0).animate({
+          Counter: $(this).text()
+        }, {
+            duration: 2000,
+            easing: 'swing',
+            step: function (now) {
+              $(this).text(Math.ceil(now));
+            }
+          });
+      });
+
+
+      $('.modal').modal();
+
+      $('.fixed-action-btn').floatingActionButton();
+
+      $('select').formSelect();
+
+      $('.collapsible').collapsible();
+
+      CKEDITOR.replace('body');
+    });
+  </script>
+</body>
+
+</html>
